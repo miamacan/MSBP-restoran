@@ -4,7 +4,22 @@ Seminarski rad iz kolegija Moderni sustavi baza podataka, Fakultet primijenjene 
 
 Autorica: Mia Macan
 
+---
+
 ## Sadržaj
+
+- [O projektu](#o-projektu)
+- [Struktura repozitorija](#struktura-repozitorija)
+- [Model](#model)
+- [Pokretanje](#pokretanje)
+
+---
+
+## O projektu
+
+Baza podataka u PostgreSQL-u koja prati poslovanje restorana: goste i rezervacije, stolove, zaposlenike i njihove smjene, jelovnik, narudžbe i plaćanja. Gosti mogu ocijeniti hranu i uslugu, a procedure i okidači provjeravaju unose (npr. broj osoba ne smije biti veći od broja sjedala za stolom).
+
+## Struktura repozitorija
 
 | Datoteka | Opis |
 | --- | --- |
